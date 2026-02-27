@@ -1,0 +1,68 @@
+:root {
+  --ocre: #E26D28;
+  /* Laranja forte / accent */
+  --palha: #E8DCC8;
+  /* Bege secundário de apoio */
+  --creme: #F5EFEB;
+  /* Fundo principal / Bege claro */
+  --preto: #1A1A1A;
+  /* Textos e fundos escuros */
+  --branco: #FFFFFF;
+
+  --font-display: 'Playfair Display', serif;
+  --font-heading: 'DM Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--creme);
+  color: var(--preto);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--ocre);
+  color: var(--creme);
+}
+
+/* Scrollbar Customizada */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--preto);
+}
+
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--ocre) 40%, transparent);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ocre);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Ocultar bordas arredondadas globalmente de botões e inputs */
+button,
+input,
+textarea {
+  border-radius: 0;
+  font-family: inherit;
+}
